@@ -1,4 +1,4 @@
-# AZMTH Voice Assistant
+# Offline Voice Assistant
 
 An end-to-end offline conversational AI assistant built with local speech
 recognition, local language models, and local text-to-speech.
