@@ -94,7 +94,3 @@ validation gate, and prints a structured report.
 - `config.py` single source of tunables (`AZMTH_*` env overrides)
 - `asr_debug.py` standalone ASR diagnostics tool
 - `main.py`  threaded pipeline orchestration
-
-AZMTH aims to build a privacy-first conversational AI that runs entirely
-on edge devices, enabling intelligent voice interaction without reliance
-on cloud infrastructure.
